@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "dataVersion": "builder-beta-1.5-spain",
-  "publishedAt": "2026-07-20T06:00:00Z",
-  "fileSize": 21344256,
-  "checksum": "9959778e75bb965fb0b0a263b2ba58b5d1e553c41833ae74cbadb329d2baac4a",
+  "dataVersion": "builder-beta-1.10-ota001",
+  "publishedAt": "2026-07-23T07:34:42.000Z",
+  "fileSize": 21471232,
+  "checksum": "d1bfcf1db0f6e0a190c62976d5f6a87aa84e4a6e41d4a469c61977f30dd027d3",
   "downloadUrl": "https://talaverillamarco.github.io/camper-services-ota/latest/camper.db",
-  "releaseNotes": "Primera publicación OTA: base de datos España (builder-beta-1.5-spain), 4935 POIs.",
+  "releaseNotes": "Correcciones menores, actualización de datos y mejoras generales de la base de datos (OTA-001).",
   "minimumAppVersion": "1.15.0",
-  "description": "POIs España — builder-beta-1.5-spain"
+  "description": "POIs España — builder-beta-1.10-ota001"
 }
